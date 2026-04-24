@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.pytest_cache/
+
+# Virtualenvs
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+relay.log
+
+# Local overrides
+config.local.yaml
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

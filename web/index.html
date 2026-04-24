@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Drone Live View</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="screen"></div>
+
+  <div id="overlay" class="overlay visible">
+    <svg class="drone-icon" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="14" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="50" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="14" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="50" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <line x1="20" y1="20" x2="44" y2="44" stroke="currentColor" stroke-width="2"/>
+      <line x1="44" y1="20" x2="20" y2="44" stroke="currentColor" stroke-width="2"/>
+      <rect x="24" y="24" width="16" height="16" rx="2"
+            fill="currentColor" opacity="0.3"
+            stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="title">Drone Live View</div>
+    <div id="overlay-msg" class="msg">Verbinde…</div>
+  </div>
+
+  <div id="status" class="status status-connecting" title="Verbindungsstatus">
+    <span class="dot"></span>
+    <span id="status-text">Verbinde…</span>
+  </div>
+
+  <!-- noVNC 1.4.0 as ES module from jsDelivr; Tizen 5+ supports ES modules. -->
+  <script type="module" src="/viewer.js"></script>
+</body>
+</html>
